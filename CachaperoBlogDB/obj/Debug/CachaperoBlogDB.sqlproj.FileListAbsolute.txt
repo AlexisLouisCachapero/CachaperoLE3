@@ -1,0 +1,10 @@
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\bin\Debug\CachaperoBlogDB.dacpac
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\bin\Debug\CachaperoBlogDB.dll
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\bin\Debug\CachaperoBlogDB.pdb
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\CachaperoBlogDB.sqlproj.AssemblyReference.cache
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\CachaperoBlogDB.dll
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\CachaperoBlogDB.pdb
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\Model.xml
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\refactor.xml
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\postdeploy.sql
+C:\Users\aleca\source\repos\CachaperoLE2\CachaperoBlogDB\obj\Debug\predeploy.sql
